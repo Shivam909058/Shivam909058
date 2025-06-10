@@ -1,5 +1,5 @@
 
-# 👋 Welcome to My GitHub Profile!  
+# 👋 My GitHub Profile!  
 <img align="right" alt="Coding" width="400" src="https://bestanimations.com/Computers/funny-homer-computer-animated-gif-38.gif">  
 
 ## 🚀 About Me  
