@@ -9,6 +9,8 @@ on:
   push:
     paths:
       - ".github/workflows/profile-telemetry.yml"
+      - "README.md"
+      - "profile/**"
 
 permissions:
   contents: write
