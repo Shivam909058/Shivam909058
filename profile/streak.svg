@@ -1,1 +1,111 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" fill="none" role="img" aria-label="STREAK — waiting for the first workflow run"><title>STREAK — waiting for the first workflow run</title><style>@font-face{font-family:SxDisplay;font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAAK8AA8AAAAABUgAAAJiAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbgRocNgZgP1NUQVRAAFQRCAqCKIFtATYCJAMgCxIABCAFbAcgG/QDQL4Mb4yQf5ZGGZ4csnmLIJJ6bqjHi7hYeqX34Xgo9jPfbn4uP4B3soRgWwvAijSgq+x4to2usDiefG1jyJpeCVCBrgXmEWtghXqyeqTeDoVu/MitsXR5+/XcrG2uNKduTChG1PwPB2iVniVSzWnM/698g4duphfF0cA13df2Awu3QMCRZRPrx6LAf/oLPL65C4vQFGvHVsrX3QRagBRSTQg0LLFJ7grG8+Bf6mwuQ6mA0enzgbg4WF8GE0wqpDSU0rxbWGUHqgqMzKiYglehMKYGWdYZIRcWaknejVlhlWJafXJvfRHWs+uDBVjviVq3AFDkuhyqko8SwEGtM47AF4sgPAh9uuvFnWkOVb7+D1se3x6Qy3KIaWpCKCUmJGbJu/3NMYnO3bPjTRJDKPQEMnpOgRBEM4cgUcGEisCEwjbQUkqFabYLiMmPBIPsh1nMAgCEGKkLStBDiQPgJIACQAqRNpRFq100O2XzKK/BLrLzNU6Vzam2tRQdwWY2t2G5wm4+WSuQGieRP2w6hka13Yx2nKCUAjye+dzTiK5G0Xz9OSiIe+3N/DG8/E/rHVssG/6162RwJL5NXlg2nAn7R13fRojrxGPVotrX/FVzdv/j5c2XhwTWvtrcv2cc3NyYqWAPTPoYfNKl9PLZDRCI2LeYER9qCfz/yqz8hp8vmMMv+dMkn2XCmATBA8N84RxkizDrZe6CPgobAwWeoUvkxc88tDg3mRAodSUIdalqB4oo6lIJaWJMQ8nVtAyaTTq2p2WKHVYs6iuZ6Ns0ZmpgYvRHm5JWrFvSsYgCjGgFAgAAAA==) format('woff2')}@font-face{font-family:SxPixel;font-weight:400;src:url(data:font/woff2;base64,d09GMgABAAAAAAIkAA4AAAAABTwAAAHUAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbIBwgBmAAdBEICoQogykBNgIkAzQLHAAEIAUGByAbrgMILgbsluNT71LqolER8fjGZzd8ZEMzHh7XyveTLE12iiyrT5eA3KlVp1aYqgpZoRGcA1IEA1/fbSC3elEkQTuyHwLku4ObAKi2ufznBPi/m/qpAdgLM0k8sf+vMXlsjxI6wYADOw8kwUl0wg2duvTZZvSgQcAeC/r50ATGgCSEKgQaa9bFrj3Xo6ECHUBbL+lN3NEj3U7ncNAviStmfsvYw8+fPnLeemPD+dLv+vI7vyUB8TW9wIaMhIwlWWBJcQ1LFmTFhh1222u/o0445XyHUjkkZ/fJay+98NxTjz1yr4Bdheg680ELVrGUu7gHKIAsFCEkIUlCZljKuJT+zMfDJUGx4Bjei2uvVVPjQo0mMZ5Vo2J6MVq3cs2HqK7BqL1a4hSIVFUTTWqzFocQIyvX0gTuCLNCXdWZmnvYIC20wiavo7UPmi2qmi5GdSqq6cRg2LVYZirSXIV+jUfiUcYBkuoy13RCeCQz8gyYwL0p50DTbzBz4/4jr6AsxuM3KmWKsynPNeg9brEbEAiEHRvvfcOr8zet4fz8Dp6uyHx4u/mnKelLmqAvgeAPhrMSTCvBKKo2Teps6quYE1V5FmOF8CBnfCWB1pICgjH7MqfuZgA=) format('woff2')}@font-face{font-family:SxMono;font-weight:400;src:url(data:font/woff2;base64,d09GMgABAAAAAATcAA8AAAAACSAAAASGAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGigbIBwqBmA/U1RBVF4AfBEIColgh1cBNgIkA1ALKgAEIAVyByAb5gZRlA/OaoAfBzlZvDl6UnP0Zkm3mAVlofNXwS0eArvPN7N7+AiIykQJdjVY9HELtunukuHz9F/TMW8CstZpXtpMyMpM1OnLOoHFl2467fc/gHzZszWznQKp2nNFNqrSApMCkq1r1abGVdgKhSjpUei3hE6/EvJV50AQEzQR6VYc8+DzQQrUAakUCqFRo1BREWo6CIGq3vqKeQuWrdOshP8CAlVDDZec/toe233uhO5MsLnMTfFYA3k39Vjanx07jIlZJBWNZli4ZA5egf4uFy3/jFyhGM3Dcmh+urS/BiE0S3RWYLC8ePDQucDvMP5o52O8p5HxdxllPCZ2EG9QyP35TAaBtp8RpLOwYIs+pnToul21V2jU3yp7HXDYSWecd9Hl/6Jj7XfIUeK5Ie6Cffba036CXXbaYXshq4X4r3bonTmGI29cvXlfUAeMFMZx7rjQxHdJvMzRPsgP9/DGHZ1jvNycvNzdgp0coDVcM5ncMhqrOMaHaxbejLkwa1bN5vBaLIRhGvygGV81AtOmoyccGo05b8JBS3sZnNjKm+E3OEI+zoO8JggBvnodgG4rBq0hADBmZmwBJM5PsYS8PeuIQUAahUEd1BtwLQ4cLemUeavpO1BfBNBn5u34xJhaDNC9CHcWPR21td0O4U2Haetcjm5YswhN3ulHEtVBuC6ejquziEMe9IE6DW01Yj/EvocevMoIK6FhxwHfXYf8y8LIcpzbedBr834fvUbHwfZ4btt3eHPb6l3ezD24dgdM3y7/8HteHSGoopGguh6j2pAwsUGamS0nM7OkG0Byha5NzahEW+mMCnCHdFVfA6bjIiiRSMrQ5DaSUUpFlDicw3R9DSC+gqrTiUrFVoqoCDYk+GeroGq0GQip5MR6PWen6i+OpiMRxZByxKBAa/Bpz352fxUqyc0+wB4Idgis+s5+3wPKP3CXW9wjUEEmU1rToO/lmqUkJRBRDFUJNOyj2ZOslfEGC6o+cNta9/1oum59K7hl33rbfxdTsiKjmeS/N1h3RZg25BwL6Kgi2s2SZB2XlKokj8RFJ0XGEaIC6mDpobAnAf6/wg5nHwr/FRBwOewwKI/iDFv/ZVAOjG+iq1KJSrSRJiqAjU5CFWgTIipHoyIpQtRGCiGphI4X0Ah0RelbPAMoQz6Xr2tsrwjlfBGpkohduKfmrMI8RrmL3bWL2/WJ/aRUyLayIK5S1dNdU8lVkgqVUESpSHhQTV83GNNFFgsWImtdXGYjZQtaWcDPHi9ayC+LrJOMSbcFBw/lycfAhUvFpqdF/VRp9V2F4m7x0PkYnBgfjbo9oKRPEDsglO0bWCKHakKjTu0krCdHFRWBnFA+efsppardtL/NRfEDPr85uhO+y/v+6Pt/WY4vKmiUIFgSPbmJQf33oPMSYu2stW7ZrNuepPXdpslgJ/RF5+jgJEyELc5BuAJfl77ocFm6pE2jTLXBHIUoK9BWj2WCurZoqYN2pJ5/pPaqhlpjv4POO2a3Mzba77CDDjlnsXN2O+awvdY46bjdTiiA/zMGoQE=) format('woff2')}.d9{font-family:SxDisplay,sans-serif;font-weight:900}.d7{font-family:SxDisplay,sans-serif;font-weight:700}.m4{font-family:SxMono,monospace;font-weight:400}.m5{font-family:SxMono,monospace;font-weight:500}.m7{font-family:SxMono,monospace;font-weight:700}.px{font-family:SxPixel,monospace;font-weight:400}text{font-kerning:none;font-variant-ligatures:none;white-space:pre}.blink{animation:blink 1.1s steps(1,end) infinite}@keyframes blink{0%{opacity:1}50%{opacity:0}}.rise{animation:rise .55s cubic-bezier(.2,.7,.2,1) both}@keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}.fade{animation:fade .6s ease-out both}@keyframes fade{from{opacity:0}to{opacity:1}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><defs><pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><rect width="1.6" height="1.6" fill="#1B2232"/></pattern></defs><path d="M12.5,0.5H494.5V182.5L482.5,194.5H0.5V12.5Z" fill="#0D1017"/><path d="M12.5,0.5H494.5V182.5L482.5,194.5H0.5V12.5Z" fill="url(#dots)"/><path d="M12.5,0.5H494.5V182.5L482.5,194.5H0.5V12.5Z" stroke="#232B3B" stroke-width="1"/><text x="24.0" y="38.0" class="d7" font-size="18" fill="#E8ECF4" letter-spacing="1" xml:space="preserve">STREAK</text><text x="24.0" y="64.0" class="px" font-size="11" fill="#D7FF1F" letter-spacing="1.2" xml:space="preserve">TELEMETRY BOOTING</text><text x="24.0" y="169.0" class="m4" font-size="12" fill="#8A93A6" xml:space="preserve">run the Profile telemetry workflow once</text><rect class="blink" x="24" y="92" width="10" height="16" fill="#D7FF1F"/></svg>
+<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink'
+                style='isolation: isolate' viewBox='0 0 495 195' width='495px' height='195px' direction='ltr'>
+        <style>
+            @keyframes currstreak {
+                0% { font-size: 3px; opacity: 0.2; }
+                80% { font-size: 34px; opacity: 1; }
+                100% { font-size: 28px; opacity: 1; }
+            }
+            @keyframes fadein {
+                0% { opacity: 0; }
+                100% { opacity: 1; }
+            }
+        </style>
+        <defs>
+            <clipPath id='outer_rectangle'>
+                <rect width='495' height='195' rx='6'/>
+            </clipPath>
+            <mask id='mask_out_ring_behind_fire'>
+                <rect width='495' height='195' fill='white'/>
+                <ellipse id='mask-ellipse' cx='247.5' cy='32' rx='13' ry='18' fill='black'/>
+            </mask>
+            
+        </defs>
+        <g clip-path='url(#outer_rectangle)'>
+            <g style='isolation: isolate'>
+                <rect stroke='#232b3b' fill='#0d1017' rx='6' x='0.5' y='0.5' width='494' height='194'/>
+            </g>
+            <g style='isolation: isolate'>
+                <line x1='165' y1='28' x2='165' y2='170' vector-effect='non-scaling-stroke' stroke-width='1' stroke='#232b3b' stroke-linejoin='miter' stroke-linecap='square' stroke-miterlimit='3'/>
+                <line x1='330' y1='28' x2='330' y2='170' vector-effect='non-scaling-stroke' stroke-width='1' stroke='#232b3b' stroke-linejoin='miter' stroke-linecap='square' stroke-miterlimit='3'/>
+            </g>
+            <g style='isolation: isolate'>
+                <!-- Total Contributions big number -->
+                <g transform='translate(82.5, 48)'>
+                    <text x='0' y='32' stroke-width='0' text-anchor='middle' fill='#e8ecf4' stroke='none' font-family='"Segoe UI", Ubuntu, sans-serif' font-weight='700' font-size='28px' font-style='normal' style='opacity: 0; animation: fadein 0.5s linear forwards 0.6s'>
+                        4,325
+                    </text>
+                </g>
+
+                <!-- Total Contributions label -->
+                <g transform='translate(82.5, 84)'>
+                    <text x='0' y='32' stroke-width='0' text-anchor='middle' fill='#34e7ff' stroke='none' font-family='"Segoe UI", Ubuntu, sans-serif' font-weight='400' font-size='14px' font-style='normal' style='opacity: 0; animation: fadein 0.5s linear forwards 0.7s'>
+                        Total Contributions
+                    </text>
+                </g>
+
+                <!-- Total Contributions range -->
+                <g transform='translate(82.5, 114)'>
+                    <text x='0' y='32' stroke-width='0' text-anchor='middle' fill='#8a93a6' stroke='none' font-family='"Segoe UI", Ubuntu, sans-serif' font-weight='400' font-size='12px' font-style='normal' style='opacity: 0; animation: fadein 0.5s linear forwards 0.8s'>
+                        Aug 28, 2022 - Present
+                    </text>
+                </g>
+            </g>
+            <g style='isolation: isolate'>
+                <!-- Current Streak label -->
+                <g transform='translate(247.5, 108)'>
+                    <text x='0' y='32' stroke-width='0' text-anchor='middle' fill='#d7ff1f' stroke='none' font-family='"Segoe UI", Ubuntu, sans-serif' font-weight='700' font-size='14px' font-style='normal' style='opacity: 0; animation: fadein 0.5s linear forwards 0.9s'>
+                        Current Streak
+                    </text>
+                </g>
+
+                <!-- Current Streak range -->
+                <g transform='translate(247.5, 145)'>
+                    <text x='0' y='21' stroke-width='0' text-anchor='middle' fill='#8a93a6' stroke='none' font-family='"Segoe UI", Ubuntu, sans-serif' font-weight='400' font-size='12px' font-style='normal' style='opacity: 0; animation: fadein 0.5s linear forwards 0.9s'>
+                        Dec 7 - Dec 8
+                    </text>
+                </g>
+
+                <!-- Ring around number -->
+                <g mask='url(#mask_out_ring_behind_fire)'>
+                    <circle cx='247.5' cy='71' r='40' fill='none' stroke='#d7ff1f' stroke-width='5' style='opacity: 0; animation: fadein 0.5s linear forwards 0.4s'></circle>
+                </g>
+                <!-- Fire icon -->
+                <g transform='translate(247.5, 19.5)' stroke-opacity='0' style='opacity: 0; animation: fadein 0.5s linear forwards 0.6s'>
+                    <path d='M -12 -0.5 L 15 -0.5 L 15 23.5 L -12 23.5 L -12 -0.5 Z' fill='none'/>
+                    <path d='M 1.5 0.67 C 1.5 0.67 2.24 3.32 2.24 5.47 C 2.24 7.53 0.89 9.2 -1.17 9.2 C -3.23 9.2 -4.79 7.53 -4.79 5.47 L -4.76 5.11 C -6.78 7.51 -8 10.62 -8 13.99 C -8 18.41 -4.42 22 0 22 C 4.42 22 8 18.41 8 13.99 C 8 8.6 5.41 3.79 1.5 0.67 Z M -0.29 19 C -2.07 19 -3.51 17.6 -3.51 15.86 C -3.51 14.24 -2.46 13.1 -0.7 12.74 C 1.07 12.38 2.9 11.53 3.92 10.16 C 4.31 11.45 4.51 12.81 4.51 14.2 C 4.51 16.85 2.36 19 -0.29 19 Z' fill='#ff3d8b' stroke-opacity='0'/>
+                </g>
+
+                <!-- Current Streak big number -->
+                <g transform='translate(247.5, 48)'>
+                    <text x='0' y='32' stroke-width='0' text-anchor='middle' fill='#e8ecf4' stroke='none' font-family='"Segoe UI", Ubuntu, sans-serif' font-weight='700' font-size='28px' font-style='normal' style='animation: currstreak 0.6s linear forwards'>
+                        2
+                    </text>
+                </g>
+
+            </g>
+            <g style='isolation: isolate'>
+                <!-- Longest Streak big number -->
+                <g transform='translate(412.5, 48)'>
+                    <text x='0' y='32' stroke-width='0' text-anchor='middle' fill='#e8ecf4' stroke='none' font-family='"Segoe UI", Ubuntu, sans-serif' font-weight='700' font-size='28px' font-style='normal' style='opacity: 0; animation: fadein 0.5s linear forwards 1.2s'>
+                        44
+                    </text>
+                </g>
+
+                <!-- Longest Streak label -->
+                <g transform='translate(412.5, 84)'>
+                    <text x='0' y='32' stroke-width='0' text-anchor='middle' fill='#34e7ff' stroke='none' font-family='"Segoe UI", Ubuntu, sans-serif' font-weight='400' font-size='14px' font-style='normal' style='opacity: 0; animation: fadein 0.5s linear forwards 1.3s'>
+                        Longest Streak
+                    </text>
+                </g>
+
+                <!-- Longest Streak range -->
+                <g transform='translate(412.5, 114)'>
+                    <text x='0' y='32' stroke-width='0' text-anchor='middle' fill='#8a93a6' stroke='none' font-family='"Segoe UI", Ubuntu, sans-serif' font-weight='400' font-size='12px' font-style='normal' style='opacity: 0; animation: fadein 0.5s linear forwards 1.4s'>
+                        Dec 6, 2023 - Jan 18, 2024
+                    </text>
+                </g>
+            </g>
+            
+        </g>
+    </svg>
