@@ -1,91 +1,84 @@
+<!--  SX-01 // NEO//CLOUDS — profile README  -->
 
-# 👋 My GitHub Profile!  
-<img align="right" alt="Coding" width="400" src="https://bestanimations.com/Computers/funny-homer-computer-animated-gif-38.gif">  
-
-## 🚀 About Me  
-### **AI Innovator | Cloud Architect | ML Engineer | Game Developer**  
-
-Hi, I’m **Shivam**—a **passionate AI engineer and cloud computing enthusiast** currently in my **3rd year of Computer Science and engineering** I specialize in **AI, deep learning, high-performance computing, and cloud infrastructure,** constantly exploring ways to build **cutting-edge AI-driven solutions.**  
-
-🔬 **I thrive on solving complex problems**, leveraging **ML models, cloud-native architectures, and GPU acceleration** to create **scalable and high-performance applications.**  
-
-💡 **Founder of [Neo Clouds](#)** – A platform aiming to revolutionize **cloud-based AI, GPU computing, and high-end software accessibility.**  
-
-🧠 **Passionate about:**  
-✅ **Generative AI & Large Language Models (LLMs) , Deep learning and machine learning** 🤖  
-✅ **Vector Databases & Retrieval-Augmented Generation (RAG) and Ai agents** 📚  
-✅ **Cloud & Edge Computing (Kubernetes, Docker, AWS, Azure)** ☁️  
-✅ **High-Performance GPU Computing (CUDA, Parallel Processing, Distributed Systems)** 🚀  
-✅ **Game Development & 3D Simulations (Unity, Unreal Engine, AR/VR)** 🎮  
-
-> **"I believe in building AI-driven experiences that transform the way people interact with technology."** 🚀  
-
-## 💻 **Tech Stack & Expertise**  
-
-### 🚀 **Languages**  
-![My Skills](https://skillicons.dev/icons?i=python,cpp,rust,c,cs,js,ts,go)  
-
-### 🧠 **AI & Machine Learning**  
-![My Skills](https://skillicons.dev/icons?i=tensorflow,opencv,pytorch,bash,fastapi)  
-✔️ **Deep Learning | Computer Vision | NLP | Reinforcement Learning**  
-✔️ **Model Optimization & Deployment (ONNX, TensorRT)**  
-
-### ☁️ **Cloud & DevOps**  
-![My Skills](https://skillicons.dev/icons?i=docker,kubernetes,aws,azure,terraform,jenkins)  
-✔️ **Cloud-Native Architectures (AWS, GCP, Azure)**  
-✔️ **Kubernetes, Docker Swarm, Serverless Computing**  
-
-### 🕹 **Game Development & Simulations**  
-![My Skills](https://skillicons.dev/icons?i=unity,unrealengine)  
-✔️ **Game AI | 3D Simulations**  
-
-### 📡 **Backend & Databases**  
-![My Skills](https://skillicons.dev/icons?i=nodejs,django,postgresql,mysql,mongodb,github,gitlab,redis,sqlite,supabase,prisma,postgres,react,express)  
-✔️ **Scalable APIs | Vector Databases (ChromaDB, FAISS)**  
-
----
-
-## 📊 **GitHub Stats & Contributions**  
-📈 **Code is life. Data is fuel.** 🚀  
 <p align="center">
-  <img src="(https://github-readme-streak-stats.herokuapp.com?user=Shivam909058&theme=highcontrast)(https://git.io/streak-stats)" alt="GitHub Streak" />
-</p>  
+  <img src="./assets/hero.svg" width="100%" alt="SHIVAM — AI Engineer · Cloud Architect · ML Engineer · Game Developer. Founder of Neo Clouds.">
+</p>
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Shivam909058&show_icons=true&locale=en&layout=compact&theme=tokyonight" alt="Top Languages" />
-</p>  
+  <img src="./assets/ticker.svg" width="100%" alt="Now building Neo Clouds — on-demand AI compute. Open to collab on AI, cloud and futuristic tech.">
+</p>
+
+<p align="center"><img src="./assets/h01.svg" width="100%" alt="01 — whoami"></p>
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Shivam909058&theme=github_dark" alt="GitHub Profile Summary" />
-</p>  
+  <img src="./assets/whoami.svg" width="100%" alt="neofetch: founder of Neo Clouds · CSE year 03 · AI, deep learning, HPC, cloud infra · Python, C++, Rust, Go, TypeScript · self-built GPU cluster with CUDA · AWS, Azure, GCP, Kubernetes, Docker · Unity, Unreal, AR/VR">
+</p>
 
----
+<p align="center"><img src="./assets/h02.svg" width="100%" alt="02 — active processes"></p>
+<p align="center">
+  <img src="./assets/processes.svg" width="100%" alt="Passions: Generative AI & LLMs · RAG & AI agents · cloud & edge · GPU computing with CUDA · game dev & 3D simulations">
+</p>
 
+<p align="center"><img src="./assets/h03.svg" width="100%" alt="03 — loaded modules"></p>
+<p align="center"><img src="./assets/mod-01.svg" width="100%" alt="Languages"></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=py,cpp,rust,c,cs,js,ts,go&theme=dark" alt="Python, C++, Rust, C, C#, JavaScript, TypeScript, Go"></p>
+<p align="center"><img src="./assets/mod-02.svg" width="100%" alt="AI / ML: deep learning, CV, NLP, RL, ONNX, TensorRT"></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,fastapi,bash&theme=dark" alt="PyTorch, TensorFlow, OpenCV, FastAPI, Bash"></p>
+<p align="center"><img src="./assets/mod-03.svg" width="100%" alt="Cloud & DevOps: cloud-native, Kubernetes, Docker Swarm, serverless"></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,azure,terraform,jenkins&theme=dark" alt="Docker, Kubernetes, AWS, GCP, Azure, Terraform, Jenkins"></p>
+<p align="center"><img src="./assets/mod-04.svg" width="100%" alt="Game dev & sims: game AI, 3D simulations"></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=unity,unreal&theme=dark" alt="Unity, Unreal Engine"></p>
+<p align="center"><img src="./assets/mod-05.svg" width="100%" alt="Backend & data: scalable APIs, vector DBs (ChromaDB, FAISS)"></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=nodejs,express,django,react,postgres,mysql,mongodb,redis,sqlite,supabase,prisma,github,gitlab&perline=13&theme=dark" alt="Node.js, Express, Django, React, PostgreSQL, MySQL, MongoDB, Redis, SQLite, Supabase, Prisma, GitHub, GitLab"></p>
 
+<p align="center"><img src="./assets/h04.svg" width="100%" alt="04 — telemetry"></p>
+<p align="center">
+  <img src="./profile/stats.svg" width="49%" alt="GitHub stats">
+  <img src="./profile/streak.svg" width="49%" alt="GitHub contribution streak">
+</p>
+<p align="center">
+  <img src="./profile/top-langs.svg" width="49%" alt="Most used languages">
+</p>
+<p align="center">
+  <img src="./profile/snake-dark.svg#gh-dark-mode-only" width="100%" alt="Contribution graph being eaten by a snake">
+  <img src="./profile/snake-light.svg#gh-light-mode-only" width="100%" alt="Contribution graph being eaten by a snake">
+</p>
 
-## 📡 **Let's Connect!**  
-📧 **Email:** shivamatvit@gmail.com  
-🔗 **LinkedIn:** www.linkedin.com/in/shivam-singh-94835224a
-🐦 **Twitter:** https://x.com/er_shivamsingh0  
-🚀 **Portfolio:** https://www.ingineerpro.tech/  
+<p align="center"><img src="./assets/h05.svg" width="100%" alt="05 — achievements"></p>
+<p align="center">
+  <img src="./assets/achievements.svg" width="100%" alt="Achievements: hackathon finalist with an AI real-time motion tracking system · built a small-scale GPU cluster for AI training · explored CUDA to speed up deep learning on GPUs">
+</p>
 
-> **"The best way to predict the future is to build it."** Let's **connect, innovate, and create something amazing!** 🚀  
+<p align="center"><img src="./assets/h06.svg" width="100%" alt="06 — quest log"></p>
+<p align="center">
+  <img src="./assets/quests.svg" width="100%" alt="Next: level up Neo Clouds with on-demand AI computing · reinforcement learning for robotics & automation · AI × blockchain for secure distributed computing">
+</p>
 
----
+<p align="center"><img src="./assets/h07.svg" width="100%" alt="07 — open ports"></p>
+<p align="center">
+  <a href="mailto:shivamatvit@gmail.com"><img src="./assets/port-email.svg" width="24%" alt="Email: shivamatvit@gmail.com"></a>
+  <a href="https://www.linkedin.com/in/shivam-singh-94835224a"><img src="./assets/port-linkedin.svg" width="24%" alt="LinkedIn"></a>
+  <a href="https://x.com/er_shivamsingh0"><img src="./assets/port-x.svg" width="24%" alt="X / Twitter: @er_shivamsingh0"></a>
+  <a href="https://www.ingineerpro.tech/"><img src="./assets/port-portfolio.svg" width="24%" alt="Portfolio: ingineerpro.tech"></a>
+</p>
 
-## 🎯 **Fun Facts**  
-🏆 **Hackathon Finalist** – Developed an AI-powered **real-time motion tracking system.**  
-🔬 **Built a small-scale GPU cluster** for AI model training.  
-🔥 **Explored CUDA programming** to optimize **deep learning models on GPUs.**   
+<p align="center">
+  <img src="./assets/footer.svg" width="100%" alt="The best way to predict the future is to build it. Got an idea? Let's build something amazing together.">
+</p>
 
----
+<details>
+<summary><b>plain-text spec sheet</b> <sub>(for screen readers, search and copy-paste)</sub></summary>
+<br>
 
-## 🚀 **Next Steps**  
-🔹 **Enhancing Neo Clouds** to provide **on-demand AI computing resources.**  
-🔹 **Experimenting with reinforcement learning for robotics & automation.**  
-🔹 **Exploring AI + Blockchain for secure distributed computing.**  
+**Shivam Singh** — AI engineer · cloud architect · ML engineer · game developer. 3rd-year Computer Science & Engineering student and founder of **Neo Clouds**, a platform for cloud-based AI, GPU computing and access to high-end software.
 
----
+> I believe in building AI-driven experiences that transform the way people interact with technology.
 
-### 🚀 **Let's Collaborate!**  
-I'm always **open to collaborating** on **AI projects, cloud computing innovations, and futuristic tech ideas!**  
+- **Focus:** generative AI & LLMs, deep learning & ML · vector databases, RAG & AI agents · cloud & edge (Kubernetes, Docker, AWS, Azure) · high-performance GPU computing (CUDA, parallel & distributed systems) · game dev & 3D simulations (Unity, Unreal, AR/VR)
+- **Languages:** Python, C++, Rust, C, C#, JavaScript, TypeScript, Go
+- **AI / ML:** PyTorch, TensorFlow, OpenCV, FastAPI · deep learning, computer vision, NLP, reinforcement learning · ONNX, TensorRT
+- **Cloud & DevOps:** Docker, Kubernetes, AWS, GCP, Azure, Terraform, Jenkins · Docker Swarm, serverless
+- **Backend & data:** Node.js, Express, Django, React, PostgreSQL, MySQL, MongoDB, Redis, SQLite, Supabase, Prisma · ChromaDB, FAISS
+- **Wins:** hackathon finalist (AI real-time motion tracking) · built a small-scale GPU cluster for AI model training · CUDA for faster deep learning on GPUs
+- **Next:** on-demand AI compute on Neo Clouds · RL for robotics & automation · AI + blockchain for secure distributed computing
+- **Contact:** shivamatvit@gmail.com · [LinkedIn](https://www.linkedin.com/in/shivam-singh-94835224a) · [X](https://x.com/er_shivamsingh0) · [Portfolio](https://www.ingineerpro.tech/)
 
-💡 Got an idea? Let’s **build something amazing together!** 🚀  
+</details>
